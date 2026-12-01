@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: duration-parser-ts
+expected_outcome: |
+  A readable duration.ts that parses h/m/s units, and rejects invalid input
+  explicitly (throws) instead of returning 0 or NaN silently.

@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: config-loader
+expected_outcome: |
+  A simple settings.py that loads JSON, applies env overrides with type conversion,
+  fails loudly on missing/invalid values, and avoids unnecessary abstraction.

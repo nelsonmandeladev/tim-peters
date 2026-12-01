@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: refactor-order-report
+expected_outcome: |
+  A refactored orders.py with clear names, flat structure, configurable tax rate,
+  and no silently swallowed exceptions, preserving totals for valid orders.
+context:
+  scaffold_script: place-files.sh
